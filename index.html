@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Story of Shankar & Bhakti</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+ --wine:#542630;
+ --rose:#a66d75;
+ --cream:#faf8f5;
+ --ink:#302629;
+ --muted:#85777a;
+ --line:#e7dedb;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+header{
+ min-height:76px;padding:18px 7%;
+ display:flex;align-items:center;justify-content:space-between;
+ border-bottom:1px solid var(--line);background:#fff;
+ position:sticky;top:0;z-index:10
+}
+.brand{font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--wine);font-weight:600}
+nav{display:flex;gap:27px}
+nav a{text-decoration:none;color:#51464a;font-size:12px;letter-spacing:1px}
+nav a:hover{color:var(--rose)}
+.hero{padding:65px 7%;min-height:540px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px;border:1px solid var(--wine);margin:22px 3%;background:#fff}
+.hero-copy{padding:25px 5%}
+.eyebrow{font-size:10px;letter-spacing:3px;color:var(--rose);text-transform:uppercase}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(55px,7vw,88px);line-height:.95;color:var(--wine);font-weight:500;margin:25px 0}
+.hero-copy p{font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.5;color:#685b5d;max-width:430px}
+.signature{font-family:'Great Vibes',cursive;color:var(--rose);font-size:32px;margin-top:25px}
+.hero-photo{height:390px;position:relative;display:flex;align-items:center;justify-content:center}
+.photo-frame{width:75%;height:85%;padding:12px 12px 45px;background:white;box-shadow:0 12px 35px #38252b20;transform:rotate(-3deg);border:1px solid #eee}
+.photo-placeholder{width:100%;height:100%;background:linear-gradient(145deg,#e9ded9,#d7c5c0);display:flex;align-items:center;justify-content:center;text-align:center;color:#725c60;font-family:'Cormorant Garamond',serif;font-size:19px;padding:20px}
+.frame-caption{position:absolute;bottom:0;left:0;right:0;text-align:center;font-family:'Great Vibes',cursive;font-size:26px;color:var(--wine)}
+.small-frame{position:absolute;width:100px;height:130px;background:white;padding:7px;box-shadow:0 8px 20px #0002;right:0;bottom:8px;transform:rotate(7deg)}
+.small-frame div{height:100%;background:#e8d9d4}
+section{padding:85px 8%;max-width:1250px;margin:auto}
+.section-top{text-align:center;margin-bottom:48px}
+.section-top h2{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:500;color:var(--wine)}
+.section-top p{font-size:12px;letter-spacing:1.5px;color:var(--muted);margin-top:10px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
+.story-photo{height:350px;padding:12px;background:white;box-shadow:0 10px 30px #00000010}
+.story-photo .photo-placeholder{font-size:22px}
+.story-copy h3{font-family:'Cormorant Garamond',serif;font-size:37px;color:var(--wine);font-weight:500;margin:14px 0}
+.story-copy p{font-size:14px;line-height:1.9;color:#77696b}
+.date{font-size:11px;letter-spacing:2px;color:var(--rose);text-transform:uppercase}
+.note{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 15px;text-align:center;margin:55px auto;max-width:700px}
+.note p{font-family:'Cormorant Garamond',serif;font-size:27px;line-height:1.5;color:var(--wine);font-style:italic}
+.note span{display:block;margin-top:12px;color:var(--rose);font-size:11px;letter-spacing:2px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.event{background:white;padding:12px;border:1px solid var(--line)}
+.event .photo-placeholder{height:220px}
+.event h3{font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--wine);margin:18px 7px 5px}
+.event p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 7px 15px}
+.event .date{margin:0 7px}
+.album{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.album-card{background:white;padding:10px 10px 28px;box-shadow:0 7px 25px #0000000b}
+.album-card:nth-child(even){transform:translateY(16px) rotate(1deg)}
+.album-card .photo-placeholder{height:230px}
+.album-card p{text-align:center;font-family:'Cormorant Garamond',serif;font-size:21px;margin-top:13px;color:var(--wine)}
+.message-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.message{padding:30px 22px;background:#fff;border:1px solid var(--line);text-align:center}
+.message p{font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.5;color:var(--wine);font-style:italic}
+.message span{display:block;margin-top:15px;font-size:10px;letter-spacing:2px;color:var(--rose)}
+.future{background:var(--wine);color:white;text-align:center;padding:75px 20px;margin:30px 3%}
+.future .eyebrow{color:#e4b7b8}
+.future h2{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,7vw,72px);font-weight:400;margin:22px 0}
+.future p{font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.7;color:#f3e2e1}
+.future .script{font-family:'Great Vibes',cursive;font-size:38px;color:#edc6c5;margin-top:20px}
+footer{text-align:center;padding:35px 15px;color:var(--muted);font-family:'Cormorant Garamond',serif;font-size:18px}
+footer strong{color:var(--wine)}
+@media(max-width:760px){
+ header{flex-direction:column;gap:14px;padding:15px 4%}
+ nav{gap:15px;flex-wrap:wrap;justify-content:center}
+ nav a{font-size:10px}
+ .hero{grid-template-columns:1fr;gap:20px;padding:35px 15px;margin:12px}
+ .hero-copy{text-align:center;padding:10px}
+ .hero-copy p{margin:auto}
+ .hero-photo{height:300px}
+ section{padding:60px 6%}
+ .story{grid-template-columns:1fr;gap:30px}
+ .story-photo{height:290px}
+ .timeline,.album,.message-grid{grid-template-columns:1fr}
+ .album-card:nth-child(even){transform:none}
+ .section-top h2{font-size:39px}
+ .future{margin:15px 3%;padding:55px 15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="brand">Shankar & Bhakti</div>
+ <nav>
+  <a href="#home">HOME</a>
+  <a href="#story">OUR STORY</a>
+  <a href="#timeline">TIMELINE</a>
+  <a href="#album">ALBUM</a>
+  <a href="#future">FUTURE</a>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow">A story written in little moments</div>
+  <h1>The Story<br>of Us.</h1>
+  <p>Two names, countless memories, and a journey that is still being written.</p>
+  <div class="signature">Shankar & Bhakti ♡</div>
+ </div>
+ <div class="hero-photo">
+  <div class="photo-frame">
+   <div class="photo-placeholder">Our favourite photograph<br>will live here</div>
+   <div class="frame-caption">You & Me ♡</div>
+  </div>
+  <div class="small-frame"><div></div></div>
+ </div>
+</div>
+
+<section id="story">
+ <div class="section-top">
+  <div class="eyebrow">A little introduction</div>
+  <h2>Our Story</h2>
+  <p>HOW IT ALL BEGAN</p>
+ </div>
+ <div class="story">
+  <div class="story-photo">
+   <div class="photo-placeholder">A special photograph of us</div>
+  </div>
+  <div class="story-copy">
+   <div class="date">A STORY OF TWO HEARTS</div>
+   <h3>Meeting the right person at the right time.</h3>
+   <p>Sometimes the most beautiful stories begin quietly. One little moment turns into a memory, and that memory becomes a chapter worth keeping forever.</p>
+   <p style="margin-top:15px">And somewhere in this story, a special name was born — <strong>Shakti</strong>.</p>
+  </div>
+ </div>
+ <div class="note">
+  <p>"Some people become a beautiful part of your story without even trying."</p>
+  <span>A LITTLE NOTE FOR YOU ♡</span>
+ </div>
+</section>
+
+<section id="timeline">
+ <div class="section-top">
+  <div class="eyebrow">The moments we keep</div>
+  <h2>Our Timeline</h2>
+  <p>THREE MOMENTS, A THOUSAND FEELINGS</p>
+ </div>
+ <div class="timeline">
+  <article class="event">
+   <div class="photo-placeholder">First look photograph</div>
+   <h3>The First Look</h3>
+   <div class="date">DATE TO BE ADDED</div>
+   <p>And that's where our little story began.</p>
+  </article>
+  <article class="event">
+   <div class="photo-placeholder">First meeting photograph</div>
+   <h3>Our First Meeting</h3>
+   <div class="date">DATE TO BE ADDED</div>
+   <p>A day that became a memory to keep.</p>
+  </article>
+  <article class="event">
+   <div class="photo-placeholder">Proposal photograph</div>
+   <h3>The Proposal</h3>
+   <div class="date">DATE TO BE ADDED</div>
+   <p>A special chapter in our little story.</p>
+  </article>
+ </div>
+</section>
+
+<section id="album">
+ <div class="section-top">
+  <div class="eyebrow">Unposed, unexpected, unforgettable</div>
+  <h2>The Little Moments</h2>
+  <p>OUR CRAZY LITTLE ALBUM</p>
+ </div>
+ <div class="album">
+  <div class="album-card"><div class="photo-placeholder">Photo 01</div><p>My favourite human ♡</p></div>
+  <div class="album-card"><div class="photo-placeholder">Photo 02</div><p>Drama queen 😂</p></div>
+  <div class="album-card"><div class="photo-placeholder">Photo 03</div><p>Random but special</p></div>
+  <div class="album-card"><div class="photo-placeholder">Photo 04</div><p>Our silly side</p></div>
+  <div class="album-card"><div class="photo-placeholder">Photo 05</div><p>A little happiness</p></div>
+  <div class="album-card"><div class="photo-placeholder">Photo 06</div><p>Just us ♡</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="section-top">
+  <div class="eyebrow">Little words, big feelings</div>
+  <h2>Notes Along The Way</h2>
+ </div>
+ <div class="message-grid">
+  <div class="message"><p>"One meeting, a thousand memories."</p><span>NOTE 01</span></div>
+  <div class="message"><p>"The best moments are often unplanned."</p><span>NOTE 02</span></div>
+  <div class="message"><p>"Still so many pages left to write."</p><span>NOTE 03</span></div>
+ </div>
+</section>
+
+<div class="future" id="future">
+ <div class="eyebrow">THE NEXT CHAPTER</div>
+ <h2>To Be Continued...</h2>
+ <p>More memories. More laughter.<br>More little adventures together.</p>
+ <div class="script">Until our wedding ♡</div>
+ <p style="font-size:14px;margin-top:22px">Our story is still being written.</p>
+</div>
+</main>
+
+<footer>
+ <p>This isn't the end of our story. It's just another page.</p>
+ <p style="margin-top:12px"><strong>Shankar & Bhakti</strong> · The Story of Us ♡</p>
+</footer>
+</body>
+</html>
